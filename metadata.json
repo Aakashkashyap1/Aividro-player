@@ -1,0 +1,6 @@
+{
+  "name": "Aividro Player",
+  "description": "All-format video and CCTV stream player with multi-view playback and live AI subtitle translation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

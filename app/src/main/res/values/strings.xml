@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Aividro Player</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_multi">Multi</string>
+    <string name="nav_streams">Streams</string>
+    <string name="nav_ai_hub">AI Hub</string>
+    <string name="action_open_file">Open File</string>
+    <string name="action_add_stream">Add CCTV</string>
+    <string name="action_multi_view">Multi-View</string>
+    <string name="action_play_now">Play Now</string>
+    <string name="action_ai_translate">AI Translate</string>
+    <string name="hero_badge">ALL-FORMAT · AI SUBTITLES</string>
+    <string name="hero_title">Play Every Video.\nUnderstand Any Language.</string>
+    <string name="hero_subtitle">CCTV RTSP, AVI, DVD/VOB, HLS, MKV &amp; MP4 with multi-view monitoring and live Gemini translation.</string>
+    <string name="empty_translations_title">No AI translations yet</string>
+    <string name="empty_translations_body">Open any video or CCTV feed and tap AI Translate to translate spoken dialogue, subtitles, or on-screen text.</string>
+    <string name="empty_streams_title">No streams in this filter</string>
+    <string name="empty_streams_body">Tap Add CCTV to connect an RTSP camera, HLS link, or open a local AVI, DVD, MKV, or MP4 file.</string>
+    <string name="mic_permission_denied">Microphone permission is required for live voice capture. You can still type dialogue, translate frames, or load SRT/VTT files.</string>
+</resources>
